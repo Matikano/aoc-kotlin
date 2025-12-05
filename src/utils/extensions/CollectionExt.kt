@@ -298,3 +298,36 @@ fun <T> List<T>.permutationsWithRepetition(size: Int): List<List<T>> {
     generate()
     return result
 }
+
+fun <T> List<T>.generateSubsequences(k: Int): List<List<T>> {
+    val results = mutableListOf<List<T>>()
+    val currentSubsequence = mutableListOf<T>()
+
+    generate(k, 0, currentSubsequence, results)
+
+    return results
+}
+
+private fun <T> List<T>.generate(
+    k: Int,
+    start: Int,
+    currentSubsequence: MutableList<T>,
+    results: MutableList<List<T>>
+) {
+    if (currentSubsequence.size == k) {
+        results.add(currentSubsequence.toList())
+        return
+    }
+
+    if (size - start < k - currentSubsequence.size) {
+        return
+    }
+
+    for (i in start until size) {
+        currentSubsequence.add(this[i])
+
+        generate(k, i + 1, currentSubsequence, results)
+
+        currentSubsequence.removeAt(currentSubsequence.size - 1)
+    }
+}

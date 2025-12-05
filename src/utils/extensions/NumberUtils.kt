@@ -32,3 +32,22 @@ object NthSum: RecursiveMemo1<Long, Long>() {
         }
     }
 }
+
+fun Int.getDivisors(): List<Int> {
+    if (this <= 0) return emptyList()
+
+    val divisors = mutableSetOf<Int>()
+
+    // 3. Iterate from 1 up to the square root of n
+    val limit = Math.sqrt(toDouble()).toInt()
+
+    for (i in 1..limit) {
+        if (this % i == 0) {
+            divisors.add(i)
+            divisors.add(this / i)
+        }
+    }
+
+    // 4. Convert the Set to a List and sort it
+    return divisors.toList().sorted()
+}

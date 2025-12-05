@@ -2,6 +2,7 @@ package utils
 
 import java.io.BufferedReader
 import java.io.File
+import kotlin.time.measureTime
 
 abstract class AocTask {
 
@@ -26,9 +27,13 @@ abstract class AocTask {
     fun inputToString(fileName: String = inputFileName): String = readFile(fileName).readText().trimIndent()
     private fun readFile(fileName: String): BufferedReader = File(fileName).inputStream().bufferedReader()
 
+    fun measurePart1(action: () -> Unit) = runMeasured(1) { action() }
+    fun measurePart2(action: () -> Unit) = runMeasured(2) { action() }
+    private inline fun runMeasured(partNumber: Int, action: () -> Unit) = println("Part $partNumber took ${measureTime(action)}\n")
+
     private fun printHeader() {
         println("-------------------------------------")
-        println("AoC 2024 Task ${this.javaClass.simpleName}")
+        println("AoC 2025 Task ${this.javaClass.simpleName}")
         println()
     }
 
