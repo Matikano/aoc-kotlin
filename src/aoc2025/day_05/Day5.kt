@@ -34,7 +34,7 @@ object Day5: AocTask() {
         return ranges to ids
     }
 
-    fun ID.isFresh(ranges: List<LongRange>): Boolean = ranges.any { this in it }
+    fun ID.isFresh(ranges: List<LongRange>): Boolean = ranges.any { it.contains(this) }
 
     fun List<LongRange>.reduceOverlaps(): List<LongRange> {
         if (isEmpty())

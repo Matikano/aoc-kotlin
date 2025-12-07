@@ -331,3 +331,21 @@ private fun <T> List<T>.generate(
         currentSubsequence.removeAt(currentSubsequence.size - 1)
     }
 }
+
+fun <T> List<List<T>>.transpose(): List<List<T>> {
+    if (isEmpty() || first().isEmpty()) {
+        return emptyList()
+    }
+
+    val numCols = first().size
+
+    if (any { it.size != numCols }) {
+        throw IllegalArgumentException("All inner lists must have the same size for transposition.")
+    }
+
+    return (0 until numCols).map { colIndex ->
+        map { row ->
+            row[colIndex]
+        }
+    }
+}
