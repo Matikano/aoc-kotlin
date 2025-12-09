@@ -1,6 +1,8 @@
 package aoc2021.day_19
 
 import kotlin.math.abs
+import kotlin.math.pow
+import kotlin.math.sqrt
 
 data class Position3D(
     val x: Int,
@@ -47,6 +49,13 @@ data class Position3D(
             abs(other.y - y),
             abs(other.z - z),
         ).sorted()
+
+    infix fun distance(other: Position3D): Double =
+        sqrt(
+            (x - other.x).toDouble().pow(2.0) +
+                    (y - other.y).toDouble().pow(2.0) +
+                    (z - other.z).toDouble().pow(2.0)
+        )
 
     companion object {
         const val NUMBER_OF_3D_ROTATIONS = 24
