@@ -47,6 +47,10 @@ data class Grid<T>(
         }.sortedBy { it.position }
     )
 
+    fun changeValue(newValue: T, position: Position) {
+        get(position)?.also { cell -> cell.value = newValue }
+    }
+
     companion object {
         fun String.toCharGrid(): Grid<Char> =
             Grid(

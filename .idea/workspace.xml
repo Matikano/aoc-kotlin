@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4f4d4a33-ada8-4f00-8ce1-14cd8ed3598a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/Main.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_01/Day1.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_01/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_01/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_02/Day2.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_02/Instruction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_02/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_02/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_03/Day3.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_03/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_03/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_04/BingoBoard.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_04/Day4.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_04/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_04/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_05/Day5.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_05/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_05/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_06/Day6.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_06/LanternFishCount.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_06/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_06/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_07/Day7.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_07/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_07/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_08/Day8.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_08/SevenSegment.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_08/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_08/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_09/Day9.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_09/SmokeBasin.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_09/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_09/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_10/Day10.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_10/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_10/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_11/Day11.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_11/OctopusGrid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_11/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_11/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_12/CaveSystem.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_12/Day12.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_12/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_12/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_13/Day13.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_13/Fold.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_13/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_13/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_14/Day14.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_14/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_14/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_15/Day15.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_15/Maze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_15/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_15/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_16/Day16.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_16/LengthEncoding.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_16/OperationType.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_16/Packet.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_16/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_16/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_17/Day17.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_17/Probe.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_17/TargetArea.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_17/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_17/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_18/BinaryTree.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_18/Day18.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_18/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_18/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_19/Day19.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_19/Position3D.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_19/Scanner.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_19/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_19/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_20/Day20.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_20/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_20/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_21/Day21.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_21/DiracDiceGame.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_21/Player.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_21/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_21/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_22/Cuboid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_22/Day22.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_22/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2021/day_22/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/Main.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_01/Day1.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_01/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_01/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_02/Day2.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_02/RockPaperScissors.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_02/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_02/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_03/Day3.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_03/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_03/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_04/Day4.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_04/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_04/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_05/Day5.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_05/Instruction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_05/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_05/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_06/Day6.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_06/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_06/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_07/Day7.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_07/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_07/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_08/Day8.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_08/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_08/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_09/Day9.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_09/Instruction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_09/Rope.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_09/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_09/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_10/Computer.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_10/Day10.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_10/Instruction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_10/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_10/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_11/Day11.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_11/ItemThrow.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_11/Monkey.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_11/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_11/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_12/Day12.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_12/HillMaze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_12/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_12/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_12/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_13/Day13.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_13/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_13/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_14/Cave.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_14/Day14.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_14/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_14/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_15/Day15.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_15/Sensor.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_15/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_15/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_16/Day16.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_16/ValveDfs.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_16/ValveGraph.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_16/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_16/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_17/Day17.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_17/Shape.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_17/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_17/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_18/Cube.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_18/Day18.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_18/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_18/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/Blueprint.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/Day19.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/OreType.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/RobotCost.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/RobotMiningDfs.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_19/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_20/Day20.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_20/LinkedListNode.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_20/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_20/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/Day21.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/Job.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/Monkey.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/MonkeyJobEvaluator.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/MonkeyJobParser.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_21/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_22/Day22.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_22/Instruction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_22/MonkeyMap.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_22/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_22/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_23/Day23.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_23/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_23/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_24/Blizzard.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_24/BlizzardBasin.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_24/Day24.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_24/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_24/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_25/Day25.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_25/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2022/day_25/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/Main.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_01/Day1.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_01/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_02/Day2.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_02/Game.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_02/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_03/Day3.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_03/NumberInGrid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_03/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_03/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_04/Card.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_04/Day4.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_04/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_04/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_05/Day5.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_05/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_05/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_06/Day6.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_06/Race.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_06/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_06/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_07/Card.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_07/Day7.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_07/Hand.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_07/HandType.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_07/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_07/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_08/Day8.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_08/Network.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_08/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_08/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_09/Day9.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_09/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_09/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_10/Day10.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_10/PipeMaze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_10/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_10/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_11/Day11.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_11/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_11/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_12/CountPossibleArrangements.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_12/Day12.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_12/Record.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_12/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_12/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_13/Day13.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_13/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_13/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_14/Day14.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_14/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_14/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_15/Day15.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_15/Lens.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_15/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_15/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_16/Day16.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_16/LavaMaze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_16/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_16/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_17/ConstrainedNode.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_17/CrucibleMaze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_17/Day17.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_17/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_17/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_18/Day18.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_18/DigPlanEntry.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_18/help.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_18/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_18/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_19/Day19.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_19/Part.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_19/Rule.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_19/Workflow.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_19/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_19/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_20/Day20.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_20/Module.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_20/Network.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_20/Pulse.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_20/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_20/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_21/Day21.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_21/Garden.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_21/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_21/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_22/Brick.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_22/Day22.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_22/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_22/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_23/Day23.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_23/HikingTrail.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_23/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_23/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_24/Day24.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_24/Hailstone.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_24/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_24/main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_24/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_25/Day25.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_25/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2023/day_25/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/Main.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_01/Day1.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_01/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_02/Day2.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_02/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_03/Day3.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_03/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_04/Day4.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_04/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_05/Day5.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_05/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_06/Day6.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_06/Grid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_06/Guard.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_06/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_07/Day7.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_07/Equation.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_07/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_08/Day8.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_08/Grid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_08/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_09/Day9.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_09/DiskMap.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_09/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_10/Day10.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_10/Digit.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_10/Grid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_10/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_11/Day11.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_11/RecursiveCount.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_11/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_12/Day12.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_12/Garden.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_12/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_13/Button.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_13/ClawMachine.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_13/Day13.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_13/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_14/Bounds.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_14/Day14.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_14/Robot.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_14/Velocity.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_14/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_15/Day15.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_15/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_16/Day16.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_16/Maze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_16/MazeResult.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_16/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_17/Computer.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_17/Day17.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_17/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_17/notes.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_17/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_18/Day18.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_18/Maze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_18/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_18/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_19/CheckDesignPossibility.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_19/Day19.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_19/PossibleDesignArrangementsCount.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_19/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_19/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_20/Day20.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_20/Maze.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_20/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_20/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_21/ComputeLengthAtDepth.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_21/Day21.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_21/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_21/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_22/Day22.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_22/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_22/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_23/Day23.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_23/Network.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_23/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_23/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/BoolOperation.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/CrossedWires.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/Day24.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/Instruction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/SwapScore.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_24/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_25/Day25.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_25/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_25/notes.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2024/day_25/test_input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/Main.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_01/Day1.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_01/Rotation.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_01/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_02/Day2.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_03/Day3.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_04/Day4.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_05/Day5.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_06/Day6.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_06/MathTask.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_06/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_07/Day7.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_07/TachyonManifoldBeamTimelinesSolver.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_07/TachyonManifoldDiagram.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_07/input.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_08/Day8.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/aoc2025/day_08/JunctionBox.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/AocTask.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/UnionFind.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/abstractions/RecursiveMemo.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/BitOperations.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/BooleanExt.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/CollectionExt.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/NumberUtils.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/PolygonUtils.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/RangeExt.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/extensions/StringExt.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/Adjacent.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/Direction.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/Grid.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/GridCell.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/Node.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/Operation.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/utils/models/Position.kt" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Matikano&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Matikano/aoc-kotlin.git&quot;,
+    &quot;accountId&quot;: &quot;e375c44b-7348-4a31-abc7-71204d0942ab&quot;
+  }
+}</component>
+  <component name="GradleScriptDefinitionsStorage" workingDir="$PROJECT_DIR$" gradleHome="C:\Users\matik\.gradle\wrapper\dists\gradle-8.5-bin\5t9huq95ubn472n8rpzujfbqh\gradle-8.5" javaHome="E:\IDEs\Android Studio\jbr" gradleVersion="8.5" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="383crd4CpuvGVdcHORdPugFwD7p" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.GitHubRepos [:aoc2025.MainKt.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Upgrade Gradle wrapper.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.17&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="MainKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="aoc2025.MainKt" />
+      <module name="aoc-kotlin.main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Kotlin.MainKt" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4f4d4a33-ada8-4f00-8ce1-14cd8ed3598a" name="Changes" comment="" />
+      <created>1768031896593</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768031896593</updated>
+    </task>
+    <servers />
+  </component>
+</project>

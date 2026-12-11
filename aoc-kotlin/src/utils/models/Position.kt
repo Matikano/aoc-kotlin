@@ -95,6 +95,12 @@ data class Position(
             rowIndex = colIndex
         )
 
+    infix fun between(other: Position): Position =
+        Position(
+            colIndex = (colIndex + other.colIndex) / 2,
+            rowIndex = (rowIndex + other.rowIndex) / 2
+        )
+
     companion object {
         operator fun Pair<Position, Position>.plus(direction: Direction): Pair<Position, Position> =
             first + direction to second + direction
