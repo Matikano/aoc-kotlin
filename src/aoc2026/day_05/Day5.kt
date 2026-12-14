@@ -1,21 +1,26 @@
 package aoc2026.day_05
 
 import utils.AocTask
+import utils.extensions.numsInt
 import utils.extensions.permutationsWithRepetition
 
 object Day5: AocTask() {
     override fun executeTask() {
         val operations = input.split(" ").map { it.toMicrowaveOperation() }
-        solvePart1 {
+        measurePart1 {
             val possibleCombinations = operations.permutationsWithRepetition(3)
-            possibleCombinations.map { perm ->
+            val result = possibleCombinations.map { perm ->
                 perm.fold(0) { acc, operation ->
                     operation.compute(acc)
                 }
             }.distinct().sum()
+            println("Result of part1 = $result")
+
+            val replace12 = MicrowaveOperation.Replace(1,2)
+            println("Replace12 on 12211221 = ${replace12.compute(12211221)}")
         }
 
-        solvePart2 {
+        measurePart2 {
             val possibleResults = mutableSetOf<Int>()
             val buttonPressQueue = mutableListOf(0)
             while (buttonPressQueue.isNotEmpty()) {
@@ -30,7 +35,8 @@ object Day5: AocTask() {
                 }
             }
 
-            possibleResults.sum()
+            val result = possibleResults.sum()
+            println("Part 2 result = $result")
         }
     }
 

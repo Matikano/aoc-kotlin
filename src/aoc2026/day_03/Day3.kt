@@ -13,13 +13,13 @@ object Day3: AocTask() {
     override fun executeTask() {
 
         val axisSquares = findAxisAlignedSquares(grid.width, grid.height)
-        solvePart1 {
+        measurePart1 {
             // Part 1
             val result = axisSquares.count { it.corners.all { corner -> corner in trees } }
             println("Found squares = $result")
         }
 
-        solvePart2 {
+        measurePart2 {
             // Part 2
             val squares = findAllSquaresWithRotation(grid.width, grid.height) - axisSquares.toSet()
             val result = squares.count { it.corners.all { corner -> corner in trees } }
