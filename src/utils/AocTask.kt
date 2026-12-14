@@ -35,6 +35,7 @@ abstract class AocTask {
         }
 
     private fun printHeader() {
+        println()
         println("-------------------------------------")
         println("AoC 2025 Task ${this.javaClass.simpleName}")
         println()

@@ -9,15 +9,12 @@ object Day8: AocTask() {
     val passwordSolver = inputToList().toPasswordSolver()
 
     override fun executeTask() {
-        println("Parsed password solver = $passwordSolver")
-        measurePart1 {
-            val password = passwordSolver.solve()
-            println("Solved password for part 1 = $password")
+        solvePart1 {
+            passwordSolver.solve()
         }
 
-        measurePart2 {
-            val password = passwordSolver.solve(100000000000000)
-            println("Solved password for part 2 = $password")
+        solvePart2 {
+            passwordSolver.solve(100000000000000)
         }
     }
 

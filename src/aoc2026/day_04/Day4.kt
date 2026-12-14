@@ -7,16 +7,14 @@ object Day4: AocTask() {
     override fun executeTask() {
         val barcodes = inputToList().map(::Barcode)
 
-        measurePart1 {
+        solvePart1 {
             // Part 1
-            val sum = barcodes.sumOf { it.solve() }
-            println("Part 1 sum = $sum")
+            barcodes.sumOf { it.solve() }
         }
 
-        measurePart2 {
+        solvePart2 {
             // Part 2
-            val barcode = Barcode(barcodes.joinToString("") { it.encoding })
-            println("Part 2 barcode = $barcode")
+            Barcode(barcodes.joinToString("") { it.encoding }).solve()
         }
     }
 }

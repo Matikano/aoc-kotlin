@@ -22,37 +22,31 @@ object Day7: AocTask() {
         .also { println("Instructions $it") }
 
     override fun executeTask() {
-        measurePart1 {
-            val result = resolveWithUnionFind(SHOVEL, instructions)
-                ?: error("Could not find position of SHOVEL")
-
-            println("Position of $SHOVEL = $result")
+        solvePart1 {
+            resolveWithUnionFind(SHOVEL, instructions)
         }
 
-        measurePart2 {
-            val result = resolveWithUnionFind("X", instructions)
-                ?: error("Could not find position of X")
-
-            println("Position of X = $result")
-        }
+//        solvePart2 {
+//            resolveWithUnionFind("X", instructions)
+//        }
     }
 
     private fun String.toInstruction(): Pair<ID, Instruction> {
         val split = split(" ")
         val id = split.first()
         return id to when  {
-            contains(INSTR_AT) -> split.last().numsInt().let { (col, row) -> Instruction.At(Position(col, row)) }
+            contains(INSTR_AT) -> split.last().numsInt().let { (col, row) -> At(Position(col, row)) }
             contains(INSTR_FROM) -> split[2].split(",").map {
                 val value = it.tail().toInt()
                 if (it.contains('-')) -1 * value
                 else value
             }.let { (col, row) ->
-                Instruction.From(
+                From(
                     other = split.last(),
                     delta = Position(col, row)
                 )
             }
-            contains(INSTR_BETWEEN) -> Instruction.Between(
+            contains(INSTR_BETWEEN) -> Between(
                 one = split[3],
                 another = split.last()
             )

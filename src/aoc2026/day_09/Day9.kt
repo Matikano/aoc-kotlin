@@ -334,13 +334,9 @@ object Day9 : AocTask() {
     }
 
     override fun executeTask() {
-        measurePart2 {
+        solvePart2 {
             grid.fixDamagedTiles()
-            println("Fixed grid")
-            grid.print()
-
-            val totalPrintTime = grid.cells.sumOf { it.printTime() }
-            println("Part 2 result, total printTime = $totalPrintTime")
+            grid.cells.sumOf { it.printTime() }
         }
     }
 }

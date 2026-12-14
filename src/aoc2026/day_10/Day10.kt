@@ -16,23 +16,17 @@ object Day10: AocTask() {
         val labyrinthRegions = input.split("\n\n")
             .map { LabyrinthRegion(it.toCharGrid()) }
 
-//        measurePart1 {
-//            val result = labyrinthRegions.fold(1L) { acc, region ->
+//        solvePart1 {
+//            labyrinthRegions.fold(1L) { acc, region ->
 //                acc * region.solveRobotsIndividually()
 //            }
-//
-//            println("Part 1 result = $result")
 //        }
 
-        measurePart2 {
+        solvePart2 {
             runBlocking {
-                val result = coroutineScope {
-                    LabyrinthRegion.solveProduct(labyrinthRegions)
-                }
-                println("Part 2 result = $result")
+                LabyrinthRegion.solveProduct(labyrinthRegions)
             }
         }
     }
-
 
 }
