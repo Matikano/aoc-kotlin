@@ -8,12 +8,12 @@ object Day7: AocTask() {
     override fun executeTask() {
         val tachyonManifoldDiagram = TachyonManifoldDiagram(inputToString().toCharGrid())
 
-        measurePart1 {
+        solvePart1 {
             val splittersHit= tachyonManifoldDiagram.solvePart1()
             println("Number of hit splitters = $splittersHit")
         }
 
-        measurePart2 {
+        solvePart2 {
             val timelines = tachyonManifoldDiagram.solvePart2()
             println("Number of timelines = $timelines")
         }

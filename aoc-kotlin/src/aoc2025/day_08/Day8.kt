@@ -3,7 +3,6 @@ package aoc2025.day_08
 import aoc2021.day_19.Position3D
 import utils.AocTask
 import utils.UnionFind
-import utils.extensions.contains
 import utils.extensions.numsInt
 import utils.extensions.uniquePairs
 
@@ -14,13 +13,13 @@ object Day8: AocTask() {
 
     override fun executeTask() {
         val boxes = toJunctionBoxList()
-        measurePart1 {
+        solvePart1 {
             val result = boxes.solveP1(CONNECTION_LIMIT)
 
             println("Part1 result = $result")
         }
 
-        measurePart1 {
+        solvePart1 {
             val result = boxes.solveP2()
 
             println("Part2 result = $result")

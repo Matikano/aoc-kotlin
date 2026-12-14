@@ -8,13 +8,13 @@ object Day2: AocTask() {
     val numberOfColors = colors.size
 
     override fun executeTask() {
-        measurePart1 {
+        solvePart1 {
             // Part 1
             val result = computeFinalDistance(input.toList())
             println("Part 1 result: $result")
         }
 
-        measurePart2 {
+        solvePart2 {
             // Part 2
             val colorDistances = colors.associateWith {
                 val index = colors.indexOf(it)

@@ -4,7 +4,6 @@ import utils.AocTask
 import utils.extensions.numsLong
 import utils.extensions.transpose
 import utils.models.Operation.Companion.toOperation
-import kotlin.collections.windowed
 import kotlin.math.log10
 
 typealias Operant = Long
@@ -17,13 +16,13 @@ object Day6: AocTask() {
         val numbers = list.dropLast(1)
         println(numbers.transpose().map { it.trim() }.filter { it.isNotEmpty() }.map { it.toLong() })
 
-        measurePart1 {
+        solvePart1 {
             val listOfTasks = toListOfTasksP1()
             listOfTasks.let(::println)
             println("Sum of math tasks result = ${listOfTasks.sumOf { it.result }}")
         }
 
-        measurePart2 {
+        solvePart2 {
             val listOfTasks = toListOfTasksP2()
             listOfTasks.let(::println)
             println("Sum of math tasks result = ${listOfTasks.sumOf { it.result }}")

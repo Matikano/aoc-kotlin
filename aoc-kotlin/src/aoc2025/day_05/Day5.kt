@@ -2,9 +2,7 @@ package aoc2025.day_05
 
 import utils.AocTask
 import utils.extensions.length
-import utils.extensions.overlaps
 import utils.extensions.plus
-import utils.extensions.uniquePairs
 
 typealias ID = Long
 
@@ -13,12 +11,12 @@ object Day5: AocTask() {
     override fun executeTask() {
         val (ranges, ids) = readToRangesAndIds()
 
-        measurePart1 {
+        solvePart1 {
             val freshCount = ids.count { it.isFresh(ranges) }
             println("Number of fresh ingredients = $freshCount")
         }
 
-        measurePart2 {
+        solvePart2 {
             val reduced = ranges.reduceOverlaps()
             println("Number of fresh ingredients = ${reduced.sumOf { it.length }}")
         }
